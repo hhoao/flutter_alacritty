@@ -2,7 +2,7 @@
 // kinetic fling. Before the fix, the fling ticker kept running after the swap,
 // so remaining fling frames would call scrollPixels on the
 // swapped-in engine's scrollback rather than the engine that started the fling.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import 'package:flutter_alacritty/config/terminal_config.dart';

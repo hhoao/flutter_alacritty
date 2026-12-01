@@ -1,6 +1,6 @@
 import 'dart:io';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_alacritty/config/config_loader.dart';
 import 'package:flutter_alacritty/example/example_app.dart';
 import 'package:flutter_alacritty/pty/shell_defaults.dart';

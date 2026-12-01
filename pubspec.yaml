@@ -23,6 +23,7 @@ dependencies:
   url_launcher: ^6.3.2
   desktop_drop: ^0.7.1
   path_provider: ^2.1.5
+  material_ui: ^1.12.0
 
 dev_dependencies:
   flutter_test:
