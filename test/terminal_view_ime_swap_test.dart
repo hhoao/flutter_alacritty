@@ -2,7 +2,7 @@
 // IME composition. Before the fix, the composition was never cleared on swap
 // because focus does not change (same FocusNode, view reused), so the stale
 // preedit could commit into the newly swapped-in engine.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import 'package:flutter_alacritty/config/terminal_config.dart';

@@ -1,7 +1,7 @@
 // Engine swap on a reused TerminalView must rebind scroll gestures to the
 // swapped-in engine — not the disposed predecessor.
 import 'package:flutter/gestures.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import 'package:flutter_alacritty/config/terminal_config.dart';
